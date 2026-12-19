@@ -10,3 +10,4 @@ __pycache__/
 .viberevert/
 .recall/
 .claude/handoff-nudge-state.json
+.claude/handoffs/
