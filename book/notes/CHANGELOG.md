@@ -27,7 +27,7 @@ See `JUNG-MYTHOPOETIC-PASS_2026-12-24.md` for sources and verification.
 | 6 | `audit_book.py` | A citation with a letter suffix and no slash ("Jung, 1959b") was read as "1959". The two-word surname "Espírito Santo" could not be matched. | Suffix read; surname folded through `SURNAME_ALIASES`. The unchanged earlier text still passes 70/70. |
 | 7 | Ch. 6 | "recognisably", a British form missed by the 6 October spelling conversion. | "recognizably". |
 
-Not done: PDF, EPUB and DOCX rebuild (no TeX in this environment). The page count will change.
+Rebuilt later the same day: interior PDF 167 pages (was 163), cream spine 0.4175 in (was 0.4075), covers, EPUB and DOCX. The new files are kept in the author's private Drive; `book/output/` still holds the 163-page build.
 
 ## Build tooling: `audit_book.py` blind spots closed (2026-10-06)
 
