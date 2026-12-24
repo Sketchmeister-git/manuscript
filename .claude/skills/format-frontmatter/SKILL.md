@@ -39,7 +39,6 @@ Bring every markdown file under `10_projects/` into line with the frontmatter st
 
 | Project folder | Volume |
 |---|---|
-| `Nobody_Gave_the_Order` | Vol I |
 | `The_Great_Inversion` | Vol II |
 | `The_Second_Position` | Vol III |
 
