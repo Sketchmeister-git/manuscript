@@ -81,7 +81,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 | Teen use of social media rose while public concern was high | Supported | Faverio and Sidoti (2024): probability panel of 1,391 US teens, self-reported; 'almost constantly online' 24% a decade earlier vs nearly half in 2024. Says nothing about adults, or about the level of assent among teens | 7 |
 | Intentional binding as agency measure | Contested | Corroborative only | 5 |
 | Libet readiness potential as prior decision | Contested | Popular reading superseded; nothing rests on it | 5 |
-| Lacking control increases illusory pattern perception, including perceiving conspiracies | Supported | Whitson and Galinsky (2008): six experiments; supports the motive, not the book's specific claim about anonymous authority | 6 |
+| Lacking control increases illusory pattern perception, including perceiving conspiracies | Contested | Whitson and Galinsky (2008; erratum 2026); Stojanov and Halberstadt (2020) found no overall experimental effect on conspiracy belief; the correlation replicates (Stojanov et al., 2020) | 6 |
 | Conspiracy motives not satisfied by belief | Supported | Direction well supported; effect sizes uncertain | 6 |
 | Form-constancy across contents | Supported by observation | Copying not excluded; selection within transmission is shown for some contents (next row), not yet for the agent-supplying form | 6 |
 | Retelling favors content bearing on recurring concerns (content bias) | Preliminary | Stubbersfield et al. (2015): social content recalled more faithfully along transmission chains; no effect on which stories people chose to read or pass on, in a small sample | 6 |

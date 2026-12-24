@@ -128,6 +128,10 @@ Slovic, P. (2007). "If I look at the mass I will never act": Psychic numbing and
 
 Stavrova, O., & Ehlebracht, D. (2019). The cynical genius illusion: Exploring and debunking lay beliefs about cynicism and competence. *Personality and Social Psychology Bulletin, 45*(2), 254–269. <https://doi.org/10.1177/0146167218783195>
 
+Stojanov, A., Bering, J. M., & Halberstadt, J. (2020). Does perceived lack of control lead to conspiracy theory beliefs? Findings from an online MTurk sample. *PLOS ONE, 15*(8), e0237771. <https://doi.org/10.1371/journal.pone.0237771>
+
+Stojanov, A., & Halberstadt, J. (2020). Does lack of control lead to conspiracy beliefs? A meta-analysis. *European Journal of Social Psychology, 50*(5), 955–968. <https://doi.org/10.1002/ejsp.2690>
+
 Stubbersfield, J. M., Tehrani, J. J., & Flynn, E. G. (2015). Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends. *British Journal of Psychology, 106*(2), 288–307. <https://doi.org/10.1111/bjop.12073>
 
 Tai, Z., & Sun, T. (2011). The rumouring of SARS during the 2003 epidemic in China. *Sociology of Health & Illness, 33*(5), 677–693. <https://doi.org/10.1111/j.1467-9566.2011.01329.x>
@@ -154,7 +158,7 @@ Wegner, D. M. (2002). *The illusion of conscious will*. MIT Press.
 
 Wesner, E., Pavuluri, A., Norwood, E., Schmidt, B., & Bernat, E. (2023). Evaluating competing models of distress tolerance via structural equation modeling. *Journal of Psychiatric Research, 162*, 95–102. <https://doi.org/10.1016/j.jpsychires.2023.03.040>
 
-Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845>
+Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845> (Correction published 2026, *Science, 394*[6829], eaeo7900)
 
 Wilson, T. D., Reinhard, D. A., Westgate, E. C., Gilbert, D. T., Ellerbeck, N., Hahn, C., Brown, C. L., & Shaked, A. (2014). Just think: The challenges of the disengaged mind. *Science, 345*(6192), 75–77. <https://doi.org/10.1126/science.1250830>
 

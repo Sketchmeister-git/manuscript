@@ -1,5 +1,18 @@
 # Changelog: *The Lion's Problem*
 
+## Lack of control and conspiracy belief: claim narrowed (2026-12-24)
+
+Author's instruction: apply the fix. Nothing about the argument's structure changes.
+
+| # | Location | Before | After |
+|---|---|---|---|
+| 1 | Ch. 6, near relatives | "Experiments show that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008)." | Reported as an early result; no overall experimental effect on conspiracy belief (Stojanov & Halberstadt, 2020); the correlation holds (Stojanov et al., 2020). |
+| 2 | Ch. 7, "As myth" | "people made to lack control perceive more patterns that are not there" offered as the motive half of the strain prediction. | Stated as a correlation only; experimental manipulations have mostly failed. |
+| 3 | Appendix C | Graded "Supported". | Graded "Contested", with the 2026 erratum and the meta-analysis. |
+| 4 | Works Cited | 78 entries. | 79: Stojanov, Bering and Halberstadt (2020), Stojanov and Halberstadt (2020); Whitson and Galinsky marked with its 2026 correction. |
+
+Sources for the change: Science erratum, 394(6829), eaeo7900 (10 December 2026): in Experiment 4, with the excluded participant restored, the visual-pattern effect is not significant (t(24) = 1.3, p = .21), the conspiracy effect remains (p = .04), and the authors keep their main conclusion.
+
 ## Jung's mythopoetic: Chapter 7 and Chapter 6 (2026-12-24)
 
 See `JUNG-MYTHOPOETIC-PASS_2026-12-24.md` for sources and verification.

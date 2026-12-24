@@ -845,7 +845,7 @@ Look at what a conspiracy theory actually provides, against what the citizen act
 
 Every entry on the right answers the corresponding lack on the left. A random error does not look like that. A solution does.
 
-The idea has near relatives, and they should be named. Popper (1945/1966) argued that the conspiracy theory of society is what remains when belief in divine agency is secularized: the gods are abandoned and sinister groups take their place.‡ Experiments show that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008). The proposal here shares their premise that a loss of control invites an invented agent or pattern. It differs by tying the invention to one kind of authority, the anonymous kind, and by saying where theories should and should not cluster, which exposes it to the tests at the end of the chapter.
+The idea has near relatives, and they should be named. Popper (1945/1966) argued that the conspiracy theory of society is what remains when belief in divine agency is secularized: the gods are abandoned and sinister groups take their place.‡ An early set of experiments reported that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008). Later work has not borne out the effect on conspiracy belief: a meta-analysis found none overall (Stojanov & Halberstadt, 2020), although the correlation between low perceived control and conspiracy belief holds (Stojanov et al., 2020). The proposal here shares their premise that a loss of control invites an invented agent or pattern. It differs by tying the invention to one kind of authority, the anonymous kind, and by saying where theories should and should not cluster, which exposes it to the tests at the end of the chapter.
 
 Two further literatures bear on the claim, and neither is a rival so much as a neighbor. The first finds that people who attribute agency and intention to inanimate things are more inclined to believe in conspiracies (Douglas et al., 2016). That describes a disposition to see an agent. The proposal here describes a situation that rewards the seeing, and the two can be true together. The second finds conspiracy mentality stronger among voters for opposition parties, those deprived of political control, although the pattern with political orientation persists when that deprivation is adjusted for (Imhoff et al., 2022). The loss of control is a trigger. Where the reach lands is a separate question, and it is the one the anonymity claim answers. Both sets of authors also treat the reach as having a function, and the evolutionary version holds that it detects dangerous coalitions, some of which do exist (van Prooijen & Van Vugt, 2018). The claim of this chapter is narrower: the function that explains the form is the supply of a refusable author.
 
@@ -1058,7 +1058,7 @@ Read this way, the saucer, the cabal and "the algorithm" are one production with
 
 What this vocabulary adds is an account of what the critique is *for*, the question Chapter 6 asked of conspiracy belief. A visionary rumor is not held because it leads anywhere. It is held because it gives a strain its shape, and once the strain has a shape the pressure to do anything further is gone. That is the discharge of Chapter 4, seen from the side of the story rather than the person. The critique of the attention economy works as the educated public's visionary rumor. It gives a felt and unlocatable loss a face. It circulates because it fits the condition, not because it equips anyone, and it satisfies at exactly the point where it stops. Chapter 4 called the general failure ungoverned myth-making, a stimulus interpreted before it is examined. The governor described in Chapter 6 checks the rumor's content and leaves its shape alone. So the critique can be accurate in every particular and still do, in the life of the person who holds it, what the saucers did.
 
-This reading makes one prediction the other four do not. If assent works as a visionary rumor, it should track felt strain, the sense of powerlessness before an arrangement, more closely than it tracks knowledge of how the arrangement works. Conspiracy belief already shows the motive half of that pattern: people made to lack control perceive more patterns that are not there, including conspiracies (Whitson & Galinsky, 2008). Appendix D sets out the same test for assent to the critique.
+This reading makes one prediction the other four do not. If assent works as a visionary rumor, it should track felt strain, the sense of powerlessness before an arrangement, more closely than it tracks knowledge of how the arrangement works. Conspiracy belief shows part of that pattern, though only as a correlation: people who perceive less control tend to hold more conspiracy beliefs, while experiments that manipulate control have mostly failed to move them (Stojanov & Halberstadt, 2020; Stojanov et al., 2020). Appendix D sets out the test for assent to the critique.
 
 ## The proposition
 
@@ -1704,6 +1704,10 @@ Slovic, P. (2007). "If I look at the mass I will never act": Psychic numbing and
 
 Stavrova, O., & Ehlebracht, D. (2019). The cynical genius illusion: Exploring and debunking lay beliefs about cynicism and competence. *Personality and Social Psychology Bulletin, 45*(2), 254–269. <https://doi.org/10.1177/0146167218783195>
 
+Stojanov, A., Bering, J. M., & Halberstadt, J. (2020). Does perceived lack of control lead to conspiracy theory beliefs? Findings from an online MTurk sample. *PLOS ONE, 15*(8), e0237771. <https://doi.org/10.1371/journal.pone.0237771>
+
+Stojanov, A., & Halberstadt, J. (2020). Does lack of control lead to conspiracy beliefs? A meta-analysis. *European Journal of Social Psychology, 50*(5), 955–968. <https://doi.org/10.1002/ejsp.2690>
+
 Stubbersfield, J. M., Tehrani, J. J., & Flynn, E. G. (2015). Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends. *British Journal of Psychology, 106*(2), 288–307. <https://doi.org/10.1111/bjop.12073>
 
 Tai, Z., & Sun, T. (2011). The rumouring of SARS during the 2003 epidemic in China. *Sociology of Health & Illness, 33*(5), 677–693. <https://doi.org/10.1111/j.1467-9566.2011.01329.x>
@@ -1730,7 +1734,7 @@ Wegner, D. M. (2002). *The illusion of conscious will*. MIT Press.
 
 Wesner, E., Pavuluri, A., Norwood, E., Schmidt, B., & Bernat, E. (2023). Evaluating competing models of distress tolerance via structural equation modeling. *Journal of Psychiatric Research, 162*, 95–102. <https://doi.org/10.1016/j.jpsychires.2023.03.040>
 
-Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845>
+Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845> (Correction published 2026, *Science, 394*[6829], eaeo7900)
 
 Wilson, T. D., Reinhard, D. A., Westgate, E. C., Gilbert, D. T., Ellerbeck, N., Hahn, C., Brown, C. L., & Shaked, A. (2014). Just think: The challenges of the disengaged mind. *Science, 345*(6192), 75–77. <https://doi.org/10.1126/science.1250830>
 
@@ -1819,7 +1823,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 | Teen use of social media rose while public concern was high | Supported | Faverio and Sidoti (2024): probability panel of 1,391 US teens, self-reported; 'almost constantly online' 24% a decade earlier vs nearly half in 2024. Says nothing about adults, or about the level of assent among teens | 7 |
 | Intentional binding as agency measure | Contested | Corroborative only | 5 |
 | Libet readiness potential as prior decision | Contested | Popular reading superseded; nothing rests on it | 5 |
-| Lacking control increases illusory pattern perception, including perceiving conspiracies | Supported | Whitson and Galinsky (2008): six experiments; supports the motive, not the book's specific claim about anonymous authority | 6 |
+| Lacking control increases illusory pattern perception, including perceiving conspiracies | Contested | Whitson and Galinsky (2008; erratum 2026); Stojanov and Halberstadt (2020) found no overall experimental effect on conspiracy belief; the correlation replicates (Stojanov et al., 2020) | 6 |
 | Conspiracy motives not satisfied by belief | Supported | Direction well supported; effect sizes uncertain | 6 |
 | Form-constancy across contents | Supported by observation | Copying not excluded; selection within transmission is shown for some contents (next row), not yet for the agent-supplying form | 6 |
 | Retelling favors content bearing on recurring concerns (content bias) | Preliminary | Stubbersfield et al. (2015): social content recalled more faithfully along transmission chains; no effect on which stories people chose to read or pass on, in a small sample | 6 |
