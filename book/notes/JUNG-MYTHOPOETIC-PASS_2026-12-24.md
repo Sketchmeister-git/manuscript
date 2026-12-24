@@ -59,3 +59,9 @@ None of the new DOIs is flagged as retracted in the Wiley records read. The full
 1. Keep the new section as a fifth vocabulary in Chapter 7, or move it to the end of Chapter 6 ("The algorithm and the cabal"), where the saucer-cabal-algorithm triple would sit beside Proposition 19.
 2. Whether to keep the two Jung quotations while they are † or reduce them to paraphrase (‡) until the printed pages are in hand. The trickster paragraph raised the same question on 6 October.
 3. Rebuild the PDF, EPUB and DOCX. This pass changed only `book/src/` and the master (no TeX here); the page count will move, so the spine width in `KDP-UPLOAD-CHECKLIST.md` (163 pages) needs re-checking.
+
+### Author decisions, 2026-12-24
+
+- Item 1: keep the section in Chapter 7. No change.
+- Item 2: keep the two Jung quotations, still marked †, until the printed pages are in hand. No change.
+- Where `design-log/INBOX.md` lives: the author is not sure. A Drive search for "INBOX" and "design-log" found margin-notes inbox files but no `design-log/INBOX.md`. The comparison with it stays undone.
