@@ -83,7 +83,9 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 | Libet readiness potential as prior decision | Contested | Popular reading superseded; nothing rests on it | 5 |
 | Lacking control increases illusory pattern perception, including perceiving conspiracies | Supported | Whitson and Galinsky (2008): six experiments; supports the motive, not the book's specific claim about anonymous authority | 6 |
 | Conspiracy motives not satisfied by belief | Supported | Direction well supported; effect sizes uncertain | 6 |
-| Form-constancy across contents | Supported by observation | Copying not excluded; selection argument untested | 6 |
+| Form-constancy across contents | Supported by observation | Copying not excluded; selection within transmission is shown for some contents (next row), not yet for the agent-supplying form | 6 |
+| Retelling favors content bearing on recurring concerns (content bias) | Preliminary | Stubbersfield et al. (2015): social content recalled more faithfully along transmission chains; no effect on which stories people chose to read or pass on, in a small sample | 6 |
+| A visionary rumor answers a situation of collective danger | Speculative | Jung (1959b); one historical case, chosen because it fits; illustrative only, and Jung's archetypal explanation of it is not adopted | 7 |
 | Cynical genius illusion and calibration | Supported | Large multinational data | 9 |
 | Treatments reduce partisan animosity and antidemocratic attitudes | Supported | Voelkel et al. (2024), a 32,059-person experiment; attitudes, not long-run conduct; persistence not assessed here | 9 |
 | Affective polarization as the form civil conflict takes | Supported | Iyengar et al. (2019), review; the identification with the book's "civil conflict" is interpretive | 9 |
@@ -95,7 +97,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 ## Standing limits
 
-**The book has the form of what it diagnoses.** It describes a hidden order behind the visible one, an adversary, a disclosure and a reader who comes to see. Chapter 6 says this form does not sort by respectability, and the book falls under that judgment. Falsifiers and grades are a partial governor, not an exemption.
+**The book has the form of what it diagnoses.** It describes a hidden order behind the visible one, an adversary, a disclosure and a reader who comes to see. Chapter 6 says this form does not sort by respectability, and the book falls under that judgment. Falsifiers and grades are a partial governor, not an exemption. Chapter 7's reading of myth applies here too: a book is a story that gives a strain a shape, and only its author's conduct shows whether it is held or merely repeated.
 
 **The empirical support is selected.** The grades follow the stated scale, but the citations have not been audited symmetrically for disconfirming work. A hostile reader would find gaps.
 
@@ -119,7 +121,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 **Proposition 5.** *Domain test:* if conspiracy claims cluster around clearly attributable domains as readily as around diffuse ones, the mechanism is wrong. *Attribution experiment (the most valuable study the book implies):* compare correction alone, genuine attributional disclosure naming a real accountable agent, and a control. If disclosure does not outperform correction on endorsement, prefer the motivated-cognition account.
 
-**Proposition 6.** Longitudinal evidence that involvement in conspiracy belief limits itself with exposure would refute it. Evidence that form-constancy is fully explained by copying, with the shape absent wherever transmission is implausible, would remove the diagnostic force of the form argument.
+**Proposition 6.** Longitudinal evidence that involvement in conspiracy belief limits itself with exposure would refute it. Evidence that form-constancy is fully explained by copying, with the shape absent wherever transmission is implausible, would remove the diagnostic force of the form argument. *Selection test:* pass along transmission chains stories that share their content but differ in whether they supply an agent, with readers high and low in felt control. If the agent-supplying versions are not retold more faithfully, or chosen more often, by readers low in control, the claim that function explains uptake loses its support.
 
 **Proposition 7.** If the unfilled interval proved to be experienced as neutral rather than as relief from something, Proposition 7 would lose its content.
 
@@ -131,7 +133,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 **Propositions 14–17.** *Understanding test (most important):* if mechanistic knowledge of recommendation systems predicts reduced use, controlling for confounds, the education remedy is better than the book allows. *Introspection test:* reliable introspective report of the moment of reach refutes Proposition 14. *Reliability test:* if more reliable systems carry greater public attributional knowledge, Proposition 15 is backwards. *Authorship test:* if authorship reports discriminate reliably between shaped and unshaped choices, Proposition 16 fails. *Vocabulary test:* if adopting critical vocabulary alone increases attributional knowledge, Proposition 17 fails.
 
-**Proposition 18.** *Conduct test at scale:* if people who assent to the critique behave differently from matched people who have never met it, the chapter is refuted. *Longitudinal test:* assent acting as a leading indicator of behavioral change would make it a stage rather than an equilibrium. *Specification test:* if most assenters can state the mechanism accurately, the conformity reading fails.
+**Proposition 18.** *Conduct test at scale:* if people who assent to the critique behave differently from matched people who have never met it, the chapter is refuted. *Longitudinal test:* assent acting as a leading indicator of behavioral change would make it a stage rather than an equilibrium. *Specification test:* if most assenters can state the mechanism accurately, the conformity reading fails. *Strain test:* if assent to the critique tracks knowledge of how recommendation systems work more closely than it tracks felt powerlessness, the reading of the critique as myth fails.
 
 **Proposition 19.** *Unpacking survey:* ask people who use "the algorithm" to unpack it into a decision. The proposition predicts near-universal failure, including among professional critics.
 
@@ -149,6 +151,8 @@ In the master text of this book, a dagger (†) marks a quotation or figure that
 2. **Jung, *Collected Works* 9i, ¶472** (Chapter 8). The passage on the trickster as "a forerunner of the saviour" is quoted from secondary sources and has not been checked against the printed volume. *Needed:* verification against CW 9i.
 3. **"Skin-encapsulated ego"** (Introduction and Conclusion). The phrase is widely attributed to Watts and associated with *The Book*. *Needed:* page location.
 4. **The 1998 NASA survey goal and its completion** (Chapter 1). The goal of finding 90 percent of the kilometer-class near-Earth objects is reported as set in 1998 and met. The text says "set for NASA" because the source of the mandate (Congress or NASA's own commitment) and the date of completion have not been confirmed. *Needed:* a NASA or Congressional primary document.
+5. **Jung, *Collected Works* 9i, ¶262** (Chapter 6). The phrases "tradition and transmission by migration" and "autochthonous revival" are quoted as they appear in Merchant (2021), who quotes the passage at length, and have not been checked against the printed volume. *Needed:* verification against CW 9i, and the page range of "The psychology of the child archetype" for the Works Cited.
+6. **Jung (1959b), "a situation of collective distress or danger"** (Chapter 7). The phrase was checked only against the APA PsycInfo abstract of the article, which quotes it. The fuller version in *Flying Saucers* (Collected Works Vol. 10) has not been consulted. *Needed:* the printed page of the 1959 article, or the paragraph in CW 10.
 
 ## Paraphrases awaiting verbatim wording (‡)
 

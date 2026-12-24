@@ -81,6 +81,7 @@ INDEX_TERMS = {
     "lion (Nietzsche)": r"\blion\b|\blions\b",
     "moral distress": r"[Mm]oral distress",
     "moral residue": r"moral residue|crescendo effect",
+    "mythopoiesis": r"\b[Mm]ythopoiesis\b|myth-making",
     "near-Earth objects": r"near-Earth|asteroid",
     "norms": r"\bnorms?\b",
     "norm entrepreneurs": r"norm entrepreneur",
@@ -97,6 +98,7 @@ INDEX_TERMS = {
     "algorithm, the": r"\b[Tt]he algorithm\b",
     "trickster": r"\btrickster\b",
     "Ubermensch@Übermensch": r"Übermensch",
+    "visionary rumor": r"visionary rumor",
     "wu wei": r"\bwu wei\b",
     # --- Works discussed in the text
     "Infinite Jest@\\textit{Infinite Jest}": r"Infinite Jest",

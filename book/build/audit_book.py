@@ -64,8 +64,10 @@ FRONTMATTER_PATH = BOOK_DIR / "build" / "frontmatter.tex"
 # Works Cited entries are keyed by first-author surname and the year printed in
 # the entry; in-text "Original/Translation" years cite the translation year.
 # The same table folds an organisation's full in-text name to its key, so
-# "(Center for Near-Earth Object Studies, 2026)" is read as ("Center", "2026").
-SURNAME_ALIASES = {"Center for Near-Earth Object Studies": "Center", "Tocqueville, A. de": "Tocqueville"}
+# "(Center for Near-Earth Object Studies, 2026)" is read as ("Center", "2026"), and a
+# two-word surname such as "Espírito Santo" is read as its last word, as the in-text
+# pattern sees it.
+SURNAME_ALIASES = {"Center for Near-Earth Object Studies": "Center", "Tocqueville, A. de": "Tocqueville", "Espírito Santo": "Santo"}
 
 # "Surname, I. (Year)": personal authors. "Name. (Year).": a single-name author or
 # an organisation (Aristotle, Laozi, Center for Near-Earth Object Studies).
@@ -130,7 +132,7 @@ def in_text_citations(body_text: str) -> set:
     # A capitalised surname, optionally with an internal apostrophe (O'Brien); it
     # cannot start in the middle of a word.
     name = r"(?<![A-Za-zÀ-ÿ])((?:van |de |von )?[A-Z](?:[A-Za-zÀ-ÿ\-]+|['’][A-Z][A-Za-zÀ-ÿ\-]+))"
-    year = r"(?:ca\. \d+ B\.C\.E\.|\d{4}(?:–\d{4})?)/?(\d{4}[a-z]?)?"
+    year = r"(?:ca\. \d+ B\.C\.E\.|\d{4}[a-z]?(?:–\d{4})?)/?(\d{4}[a-z]?)?"
     patterns = [
         # Narrative form with a title between name and year: Name's *Title* (Year)
         rf"{name}['’]s \*[^*]+\* \(({year})()",

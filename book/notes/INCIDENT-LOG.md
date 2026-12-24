@@ -1,6 +1,6 @@
 # Incident Log
 
-Tally (this pass): 9 incidents; 7 resolved in-session, 2 open.
+Tally (this pass): 9 incidents; 7 resolved in-session, 2 open. Later passes append below.
 
 | # | Date | Step | Incident | Resolution |
 |---|---|---|---|---|
@@ -18,3 +18,6 @@ Tally (this pass): 9 incidents; 7 resolved in-session, 2 open.
 | 12 | 2026-10-07 | Adversarial pass | The skill says to put the critique block at the end of the draft; the author's standing ruling of 26 September (critique in an appendix or notes, body confident) conflicts. | Followed the ruling: the block is in `ADVERSARIAL-PASS_2026-10-07.md` and its public subset in Appendix D. Proposed skill update: when ruling 3 is in force, place the block in the notes. |
 | 13 | 2026-10-07 | Sources | Hosts hhs.gov (Surgeon General advisory) returned 403; Pew's 2022 social-media page 404. | Used only the verified Pew 2024 teen report; the Surgeon General advisory was not cited. |
 | 14 | 2026-10-07 | Tooling | Consensus rate-limited two of three batched searches (retried one at a time). A guessed DOI for Imhoff et al. was wrong (10.1038/s41562-022-01258-7); the Crossref title lookup gave 10.1038/s41562-021-01258-7. | Used only DOIs resolved on Crossref. Never write a DOI from memory. |
+| 15 | 2026-12-24 | Intake | `design-log/INBOX.md`, named in the request, is not in the repository on any branch; `main` holds only the README. | Compared against `Claude-Draft-10/2` and the adversarial pass only, and branched from `Claude-Draft-10/2`. **Open:** the author to say where the inbox lives. |
+| 16 | 2026-12-24 | Sources | archive.org and api.crossref.org are blocked from this environment; the Wiley page for Jung (1959b) showed a human-verification check, which was not attempted; Scite needs a paid plan. | Read peer-reviewed full text through Wiley Scholar Gateway and resolved DOIs through OpenAlex. Every new Jung quotation is marked †. **Open:** Crossref `updated-by` check on the eight new DOIs. |
+| 17 | 2026-12-24 | Audit | The citation sweep read "Jung, 1959b" (letter suffix, no slash) as "1959". | Pattern fixed in `audit_book.py`; logged in the changelog. |

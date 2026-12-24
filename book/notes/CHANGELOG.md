@@ -1,5 +1,21 @@
 # Changelog: *The Lion's Problem*
 
+## Jung's mythopoetic: Chapter 7 and Chapter 6 (2026-12-24)
+
+See `JUNG-MYTHOPOETIC-PASS_2026-12-24.md` for sources and verification.
+
+| # | Location | Before | After |
+|---|---|---|---|
+| 1 | Ch. 7 | Four vocabularies; no account of what the critique is *for*. | Five: new section "As myth" (Jung's visionary rumor; the saucer, the cabal and "the algorithm" as one production with three contents; a strain prediction). |
+| 2 | Ch. 6, form-constancy | The copying alternative answered by assertion only ("Function explains why it lands"). | Jung's own version of the alternative (CW 9i ¶262) stated and declined; content-bias evidence from transmission chains added (Stubbersfield et al., 2015), with its limit. |
+| 3 | Ch. 8; Works Cited | *Aion* cited as "Jung, 1951/1959". | "1951/1959a", because Jung (1959b), "A visionary rumour", is now cited. |
+| 4 | Works Cited | 70 entries. | 78: Espírito Santo (2023), Jones (2003), Jung (1959b), Jung (1968c), Merchant (2021), Myers (2009), Stubbersfield et al. (2015), Tai and Sun (2011). |
+| 5 | Appendices C, D, E; Glossary; index | — | Form-constancy row updated and two rows added (C); selection and strain tests and one standing-limit sentence (D); † items 5 and 6 (E); *Mythopoiesis* and *Visionary rumor* (Glossary and index). |
+| 6 | `audit_book.py` | A citation with a letter suffix and no slash ("Jung, 1959b") was read as "1959". The two-word surname "Espírito Santo" could not be matched. | Suffix read; surname folded through `SURNAME_ALIASES`. The unchanged earlier text still passes 70/70. |
+| 7 | Ch. 6 | "recognisably", a British form missed by the 6 October spelling conversion. | "recognizably". |
+
+Not done: PDF, EPUB and DOCX rebuild (no TeX in this environment). The page count will change.
+
 ## Build tooling: `audit_book.py` blind spots closed (2026-10-06)
 
 No manuscript text changed. The audit now fails where it used to pass silently:
