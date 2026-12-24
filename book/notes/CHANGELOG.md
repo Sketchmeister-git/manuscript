@@ -1,5 +1,34 @@
 # Changelog: *The Lion's Problem*
 
+## Lack of control and conspiracy belief: claim narrowed (2026-12-24)
+
+Author's instruction: apply the fix. Nothing about the argument's structure changes.
+
+| # | Location | Before | After |
+|---|---|---|---|
+| 1 | Ch. 6, near relatives | "Experiments show that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008)." | Reported as an early result; no overall experimental effect on conspiracy belief (Stojanov & Halberstadt, 2020); the correlation holds (Stojanov et al., 2020). |
+| 2 | Ch. 7, "As myth" | "people made to lack control perceive more patterns that are not there" offered as the motive half of the strain prediction. | Stated as a correlation only; experimental manipulations have mostly failed. |
+| 3 | Appendix C | Graded "Supported". | Graded "Contested", with the 2026 erratum and the meta-analysis. |
+| 4 | Works Cited | 78 entries. | 79: Stojanov, Bering and Halberstadt (2020), Stojanov and Halberstadt (2020); Whitson and Galinsky marked with its 2026 correction. |
+
+Sources for the change: Science erratum, 394(6829), eaeo7900 (10 December 2026): in Experiment 4, with the excluded participant restored, the visual-pattern effect is not significant (t(24) = 1.3, p = .21), the conspiracy effect remains (p = .04), and the authors keep their main conclusion.
+
+## Jung's mythopoetic: Chapter 7 and Chapter 6 (2026-12-24)
+
+See `JUNG-MYTHOPOETIC-PASS_2026-12-24.md` for sources and verification.
+
+| # | Location | Before | After |
+|---|---|---|---|
+| 1 | Ch. 7 | Four vocabularies; no account of what the critique is *for*. | Five: new section "As myth" (Jung's visionary rumor; the saucer, the cabal and "the algorithm" as one production with three contents; a strain prediction). |
+| 2 | Ch. 6, form-constancy | The copying alternative answered by assertion only ("Function explains why it lands"). | Jung's own version of the alternative (CW 9i ¶262) stated and declined; content-bias evidence from transmission chains added (Stubbersfield et al., 2015), with its limit. |
+| 3 | Ch. 8; Works Cited | *Aion* cited as "Jung, 1951/1959". | "1951/1959a", because Jung (1959b), "A visionary rumour", is now cited. |
+| 4 | Works Cited | 70 entries. | 78: Espírito Santo (2023), Jones (2003), Jung (1959b), Jung (1968c), Merchant (2021), Myers (2009), Stubbersfield et al. (2015), Tai and Sun (2011). |
+| 5 | Appendices C, D, E; Glossary; index | — | Form-constancy row updated and two rows added (C); selection and strain tests and one standing-limit sentence (D); † items 5 and 6 (E); *Mythopoiesis* and *Visionary rumor* (Glossary and index). |
+| 6 | `audit_book.py` | A citation with a letter suffix and no slash ("Jung, 1959b") was read as "1959". The two-word surname "Espírito Santo" could not be matched. | Suffix read; surname folded through `SURNAME_ALIASES`. The unchanged earlier text still passes 70/70. |
+| 7 | Ch. 6 | "recognisably", a British form missed by the 6 October spelling conversion. | "recognizably". |
+
+Rebuilt later the same day: interior PDF 167 pages (was 163), cream spine 0.4175 in (was 0.4075), covers, EPUB and DOCX. The new files are kept in the author's private Drive; `book/output/` still holds the 163-page build.
+
 ## Build tooling: `audit_book.py` blind spots closed (2026-10-06)
 
 No manuscript text changed. The audit now fails where it used to pass silently:

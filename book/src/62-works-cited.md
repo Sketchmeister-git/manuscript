@@ -24,6 +24,8 @@ Douglas, K. M., Sutton, R. M., & Cichocka, A. (2017). The psychology of conspira
 
 Epstein, E. G., & Hamric, A. B. (2009). Moral distress, moral residue, and the crescendo effect. *The Journal of Clinical Ethics, 20*(4), 330–342. <https://doi.org/10.1086/jce200920406>
 
+Espírito Santo, D. (2023). Playful aliens: Deceit and antipodal narratives in Chilean ufology. *Anthropology and Humanism, 48*(2), 254–265. <https://doi.org/10.1111/anhu.12499>
+
 Faverio, M., & Sidoti, O. (2024, December 12). *Teens, social media and technology 2024*. Pew Research Center. <https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/>
 
 Festinger, L. (1957). *A theory of cognitive dissonance*. Stanford University Press.
@@ -62,11 +64,17 @@ Jaynes, J. (1976). *The origin of consciousness in the breakdown of the bicamera
 
 Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. *Science, 310*(5745), 116–119. <https://doi.org/10.1126/science.1111709>
 
-Jung, C. G. (1959). *Aion: Researches into the phenomenology of the self* (R. F. C. Hull, Trans.; Collected Works Vol. 9, Pt. 2). Princeton University Press. (Original work published 1951)
+Jones, R. A. (2003). Jung's view on myth and post-modern psychology. *Journal of Analytical Psychology, 48*(5), 619–628. <https://doi.org/10.1111/1465-5922.00423>
+
+Jung, C. G. (1959a). *Aion: Researches into the phenomenology of the self* (R. F. C. Hull, Trans.; Collected Works Vol. 9, Pt. 2). Princeton University Press. (Original work published 1951)
+
+Jung, C. G. (1959b). A visionary rumour. *Journal of Analytical Psychology, 4*(1), 5–19. <https://doi.org/10.1111/j.1465-5922.1959.00005.x>
 
 Jung, C. G. (1968a). On the psychology of the trickster-figure. In *The archetypes and the collective unconscious* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 9, Pt. 1, pp. 255–272). Princeton University Press. (Original work published 1954)
 
 Jung, C. G. (1968b). *Psychology and alchemy* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 12). Princeton University Press. (Original work published 1944)
+
+Jung, C. G. (1968c). The psychology of the child archetype. In *The archetypes and the collective unconscious* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 9, Pt. 1). Princeton University Press. (Original work published 1940)
 
 Jung, C. G. (1971). *Psychological types* (H. G. Baynes, Trans., rev. R. F. C. Hull; Collected Works Vol. 6). Princeton University Press. (Original work published 1921)
 
@@ -90,7 +98,11 @@ Maier, S. F., & Seligman, M. E. P. (2016). Learned helplessness at fifty: Insigh
 
 Maravita, A., & Iriki, A. (2004). Tools for the body (schema). *Trends in Cognitive Sciences, 8*(2), 79–86. <https://doi.org/10.1016/j.tics.2003.12.008>
 
+Merchant, J. (2021). Archetypes and the 'impoverished environment' argument: A response to Goodwyn (2020). *Journal of Analytical Psychology, 66*(1), 132–152. <https://doi.org/10.1111/1468-5922.12654>
+
 Merleau-Ponty, M. (2012). *Phenomenology of perception* (D. A. Landes, Trans.). Routledge. (Original work published 1945)
+
+Myers, S. (2009). The cryptomnesic origins of Jung's dream of the multi-storeyed house. *Journal of Analytical Psychology, 54*(4), 513–531. <https://doi.org/10.1111/j.1468-5922.2009.01800.x>
 
 Nietzsche, F. (1909). *Thus spake Zarathustra: A book for all and none* (T. Common, Trans.; O. Levy, Ed.). T. N. Foulis. <https://www.gutenberg.org/ebooks/1998> (Original work published 1883–1885)
 
@@ -116,6 +128,14 @@ Slovic, P. (2007). "If I look at the mass I will never act": Psychic numbing and
 
 Stavrova, O., & Ehlebracht, D. (2019). The cynical genius illusion: Exploring and debunking lay beliefs about cynicism and competence. *Personality and Social Psychology Bulletin, 45*(2), 254–269. <https://doi.org/10.1177/0146167218783195>
 
+Stojanov, A., Bering, J. M., & Halberstadt, J. (2020). Does perceived lack of control lead to conspiracy theory beliefs? Findings from an online MTurk sample. *PLOS ONE, 15*(8), e0237771. <https://doi.org/10.1371/journal.pone.0237771>
+
+Stojanov, A., & Halberstadt, J. (2020). Does lack of control lead to conspiracy beliefs? A meta-analysis. *European Journal of Social Psychology, 50*(5), 955–968. <https://doi.org/10.1002/ejsp.2690>
+
+Stubbersfield, J. M., Tehrani, J. J., & Flynn, E. G. (2015). Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends. *British Journal of Psychology, 106*(2), 288–307. <https://doi.org/10.1111/bjop.12073>
+
+Tai, Z., & Sun, T. (2011). The rumouring of SARS during the 2003 epidemic in China. *Sociology of Health & Illness, 33*(5), 677–693. <https://doi.org/10.1111/j.1467-9566.2011.01329.x>
+
 Tocqueville, A. de. (2006). *Democracy in America* (Vol. 2; H. Reeve, Trans.). Project Gutenberg. <https://www.gutenberg.org/ebooks/816> (Original work published 1840)
 
 Voelkel, J. G., Stagnaro, M. N., Chu, J. Y., Pink, S. L., Mernyk, J. S., Redekopp, C., Ghezae, I., Cashman, M., Adjodah, D., Allen, L. G., Allis, L. V., Baleria, G., Ballantyne, N., Van Bavel, J. J., Blunden, H., Braley, A., Bryan, C. J., Celniker, J. B., Cikara, M., . . . Willer, R. (2024). Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity. *Science, 386*(6719), Article eadh4764. <https://doi.org/10.1126/science.adh4764>
@@ -138,7 +158,7 @@ Wegner, D. M. (2002). *The illusion of conscious will*. MIT Press.
 
 Wesner, E., Pavuluri, A., Norwood, E., Schmidt, B., & Bernat, E. (2023). Evaluating competing models of distress tolerance via structural equation modeling. *Journal of Psychiatric Research, 162*, 95–102. <https://doi.org/10.1016/j.jpsychires.2023.03.040>
 
-Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845>
+Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845> (Correction published 2026, *Science, 394*[6829], eaeo7900)
 
 Wilson, T. D., Reinhard, D. A., Westgate, E. C., Gilbert, D. T., Ellerbeck, N., Hahn, C., Brown, C. L., & Shaked, A. (2014). Just think: The challenges of the disengaged mind. *Science, 345*(6192), 75–77. <https://doi.org/10.1126/science.1250830>
 

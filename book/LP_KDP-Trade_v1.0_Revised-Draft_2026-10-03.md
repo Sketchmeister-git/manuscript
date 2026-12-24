@@ -845,7 +845,7 @@ Look at what a conspiracy theory actually provides, against what the citizen act
 
 Every entry on the right answers the corresponding lack on the left. A random error does not look like that. A solution does.
 
-The idea has near relatives, and they should be named. Popper (1945/1966) argued that the conspiracy theory of society is what remains when belief in divine agency is secularized: the gods are abandoned and sinister groups take their place.‡ Experiments show that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008). The proposal here shares their premise that a loss of control invites an invented agent or pattern. It differs by tying the invention to one kind of authority, the anonymous kind, and by saying where theories should and should not cluster, which exposes it to the tests at the end of the chapter.
+The idea has near relatives, and they should be named. Popper (1945/1966) argued that the conspiracy theory of society is what remains when belief in divine agency is secularized: the gods are abandoned and sinister groups take their place.‡ An early set of experiments reported that people who lack control are more likely to perceive patterns that are not there, including conspiracies (Whitson & Galinsky, 2008). Later work has not borne out the effect on conspiracy belief: a meta-analysis found none overall (Stojanov & Halberstadt, 2020), although the correlation between low perceived control and conspiracy belief holds (Stojanov et al., 2020). The proposal here shares their premise that a loss of control invites an invented agent or pattern. It differs by tying the invention to one kind of authority, the anonymous kind, and by saying where theories should and should not cluster, which exposes it to the tests at the end of the chapter.
 
 Two further literatures bear on the claim, and neither is a rival so much as a neighbor. The first finds that people who attribute agency and intention to inanimate things are more inclined to believe in conspiracies (Douglas et al., 2016). That describes a disposition to see an agent. The proposal here describes a situation that rewards the seeing, and the two can be true together. The second finds conspiracy mentality stronger among voters for opposition parties, those deprived of political control, although the pattern with political orientation persists when that deprivation is adjusted for (Imhoff et al., 2022). The loss of control is a trigger. Where the reach lands is a separate question, and it is the one the anonymity claim answers. Both sets of authors also treat the reach as having a function, and the evolutionary version holds that it detects dangerous coalitions, some of which do exist (van Prooijen & Van Vugt, 2018). The claim of this chapter is narrower: the function that explains the form is the supply of a refusable author.
 
@@ -861,9 +861,11 @@ The account from motivated cognition predicts that form should track identity. I
 
 The agent-supply account predicts that form will stay constant regardless of both, because the form *is* the function: a single concealed agent, a total explanation, a hidden order behind the visible one, a coming disclosure, and a position of initiation for the one who sees.
 
-The form is constant. It holds across the political spectrum, across educational strata, across national contexts, across centuries of documented instances, and across contents that share no propositional content at all. An early modern account of a hidden order and a contemporary one are recognisably the same object with the nouns replaced. That is not what a distribution of errors looks like. It is what a distribution of solutions looks like: many people arriving independently at one shape because the shape is what the problem requires.
+The form is constant. It holds across the political spectrum, across educational strata, across national contexts, across centuries of documented instances, and across contents that share no propositional content at all. An early modern account of a hidden order and a contemporary one are recognizably the same object with the nouns replaced. That is not what a distribution of errors looks like. It is what a distribution of solutions looks like: many people arriving independently at one shape because the shape is what the problem requires.
 
 One unglamorous alternative survives, and answering it sharpens the claim. The form may be constant because the material is *copied*. Narratives circulate, structure travels with content, and a common ancestor would explain shared form with no functional story at all. Transmission certainly happens. What it cannot explain is why the shape keeps being *taken up*: why, among all the narrative forms in circulation, this one is selected again and again by people in the condition Chapter 1 describes. Copying explains how the form travels. Function explains why it lands.
+
+Jung met the same alternative in his work on myth, and his answer shows how far the claim here should go. He granted that "tradition and transmission by migration" spread mythological motifs, held that they could not account for every recurrence, and proposed instead an "autochthonous revival" from structures inherited in the psyche itself.† (Jung, 1940/1968c, ¶262) That is a claim about inherited content, and this argument does not need it. Jung's account of myth-making cannot be separated from his model of the psyche, and psychologists have by and large declined the model (Jones, 2003). The dream he later told as the origin of the idea has itself been traced to theories he had read and absorbed without remembering their source (Myers, 2009). What survives is narrower, and it can be tested: a form can be learned by copying and still be *selected* by the condition of the person who receives it. Experiments that pass stories along chains of readers find that content bearing on a recurring human concern, such as what other people are doing to one another, is retold more faithfully than matched content without it, although in the same study it did not change which stories people chose to read or pass on (Stubbersfield et al., 2015). That is selection inside transmission, which is the mechanism the uptake argument needs. Whether the agent-supplying form is selected in this way has not been tested, and Appendix D says how it could be.
 
 ### The wall, and how to find it
 
@@ -989,7 +991,7 @@ The disreputable response to an unattributable world produces action without acc
 
 Near the front of nearly every book about attention, technology or consumer culture sits a sentence conceding that the critique is not original. It says that modern life is distracting, consumer culture is hollow, the feeds are engineered and institutional authority has decayed, and that none of this is news. Such sentences are written as disclaimers. They are not. Together they record the most important single datum in this book's argument.
 
-The datum is a conjunction. Assent to this critique is very widely distributed and cuts across partisan lines, and the assent has changed almost nothing. That conjunction needs explaining. This chapter explains it in four vocabularies: as *automaton conformity*, as *idolatry*, as *alienation*, and as the attention economy's best-specified product. It then states the proposition that follows. A critique that is universally assented to and behaviorally inert is not a stage on the way to change. It is a stable equilibrium.
+The datum is a conjunction. Assent to this critique is very widely distributed and cuts across partisan lines, and the assent has changed almost nothing. That conjunction needs explaining. This chapter explains it in five vocabularies: as *automaton conformity*, as *idolatry*, as *alienation*, as the attention economy's best-specified product, and as *myth*. It then states the proposition that follows. A critique that is universally assented to and behaviorally inert is not a stage on the way to change. It is a stable equilibrium.
 
 ## The datum
 
@@ -1001,7 +1003,7 @@ Near-universal assent was achieved within about fifteen years, on a set of propo
 
 A body of claims can be true, universally believed and inert. That is the phenomenon, and it is more interesting than either half alone.
 
-## Four explanations in four vocabularies
+## Five explanations in five vocabularies
 
 Whether these vocabularies are worth having can be tested by whether they explain this. They do.
 
@@ -1045,6 +1047,18 @@ This is the least moralistic description, and possibly the most damning. Score t
 - It can be repeated indefinitely: the same argument can be sold to the same person over and over with new examples.
 
 That is not an accidental fit. It is the specification of an ideal engagement product, and the critique meets every clause. That brings it under the counterfeit structure described in Chapter 6 (Proposition 6). The critique meets the presenting criterion, *I am attending to the problem of my attention*, without meeting the need, which is that the attention itself is unchanged. So it produces no satiety, and consumption rises. The genre's growth over fifteen years is therefore not evidence that the critique is winning. It is exactly what the counterfeit structure predicts.
+
+### As myth
+
+The fifth vocabulary comes from an unlikely place: Jung's short book on the flying saucers reported from the late 1940s on. Jung did not try to settle whether the objects existed. He asked what the reports were doing for the people who made and repeated them (Espírito Santo, 2023). His answer was the *visionary rumor*. An ordinary rumor needs nothing more than curiosity to travel (Tai & Sun, 2011). A visionary rumor carries an image that people take up because it gives form to "a situation of collective distress or danger."† (Jung, 1959b) A decade into the nuclear age, the image was of intelligent visitors from the sky who cared about the fate of the earth (Espírito Santo, 2023). It was an agent arriving from outside a danger that nobody on the ground could act on.
+
+Call the capacity at work *mythopoiesis*: the making of myth-shaped stories that give a shared strain a form. Jung tied it to his theory of archetypes, and this book does not borrow that theory. His account of myth-making cannot be separated from it, and most psychologists have not been persuaded by it (Jones, 2003). Jones also names the alternative Jung would have had to rule out: that myth-making serves some other need, such as reducing anxiety about the unknown, or power. That alternative is the one this book holds, so the borrowing is limited to form. The claim is that a recurring story-shape is taken up when it answers a condition, and that its uptake can be studied without first deciding whether its content is true. Jung's method made exactly that separation, and it is the separation Chapter 6 needed. The conspiracist's sentence and the critic's differ in truth and match in shape.
+
+Read this way, the saucer, the cabal and "the algorithm" are one production with three contents. Each supplies an agent where a person's situation contains none they can reach. The saucer's agent rescues, the cabal's persecutes, and the algorithm's merely wants, which is why Proposition 19 calls it a noun that has been given a motive. Whether the supplied agent saves or harms is content. That an agent is supplied at all is form, and the form is what the condition selects. This is an illustration of the agent-supply account, not evidence for it: Jung's case is here because it fits, and convergence chosen that way counts for nothing.
+
+What this vocabulary adds is an account of what the critique is *for*, the question Chapter 6 asked of conspiracy belief. A visionary rumor is not held because it leads anywhere. It is held because it gives a strain its shape, and once the strain has a shape the pressure to do anything further is gone. That is the discharge of Chapter 4, seen from the side of the story rather than the person. The critique of the attention economy works as the educated public's visionary rumor. It gives a felt and unlocatable loss a face. It circulates because it fits the condition, not because it equips anyone, and it satisfies at exactly the point where it stops. Chapter 4 called the general failure ungoverned myth-making, a stimulus interpreted before it is examined. The governor described in Chapter 6 checks the rumor's content and leaves its shape alone. So the critique can be accurate in every particular and still do, in the life of the person who holds it, what the saucers did.
+
+This reading makes one prediction the other four do not. If assent works as a visionary rumor, it should track felt strain, the sense of powerlessness before an arrangement, more closely than it tracks knowledge of how the arrangement works. Conspiracy belief shows part of that pattern, though only as a correlation: people who perceive less control tend to hold more conspiracy beliefs, while experiments that manipulate control have mostly failed to move them (Stojanov & Halberstadt, 2020; Stojanov et al., 2020). Appendix D sets out the test for assent to the critique.
 
 ## The proposition
 
@@ -1152,7 +1166,7 @@ The idea survives the correction, and Jung supports it elsewhere, better, in tex
 
 **The inferior function.** In Jung's typology, the fourth and least differentiated function is the one a person is genuinely and lastingly clumsy at (Jung, 1921/1971). Its properties are exactly the ones this chapter needs. It is where the unconscious enters, it resists the ego's control, and engaging it is humiliating. Development requires engaging it precisely because it cannot be performed competently. A person who works only from their strongest function becomes more *efficient*, and does not develop.
 
-**The shadow.** Integration requires acknowledging what one is and does not wish to be, including what one is bad at (Jung, 1951/1959). Refusing to be seen as incompetent is a way of refusing to see the shadow. Jung's standing claim is that what is not integrated is *projected*, and that supplies a useful mechanism: a person who cannot tolerate their own incompetence will find it in others with unusual reliability and unusual heat.
+**The shadow.** Integration requires acknowledging what one is and does not wish to be, including what one is bad at (Jung, 1951/1959a). Refusing to be seen as incompetent is a way of refusing to see the shadow. Jung's standing claim is that what is not integrated is *projected*, and that supplies a useful mechanism: a person who cannot tolerate their own incompetence will find it in others with unusual reliability and unusual heat.
 
 **Individuation as a process.** Individuation is not an attainment. It requires passing through phases in which one is not yet what one is becoming, and those phases cannot be shortened.
 
@@ -1518,6 +1532,9 @@ Moral distress
 Moral residue and the crescendo effect
 :   [Nursing ethics, Epstein and Hamric] The lasting weight of unresolved episodes of moral distress, which raises the baseline for the next episode and can end in withdrawal or numbing. (1)
 
+Mythopoiesis
+:   [Psychology, after Jung] The making of myth-shaped stories that give a shared strain a form. The book keeps the term for the form only, and not Jung's claim that the forms are inherited (archetypes). ≈ *myth-making*; *narrative sense-making* (social psychology); *content bias* (cultural evolution, for why some forms are retold). (4, 6, 7)
+
 Norm
 :   [Sociology; political science] A standard of conduct enforced by ambient expectation and mild social cost rather than by an authority. It is anonymous in origin but revisable by everyone it binds. ≈ *descriptive and injunctive norms* (social psychology); *custom*; *etiquette*. (9, Conclusion)
 
@@ -1551,6 +1568,9 @@ Subtraction without provision
 Übermensch
 :   [Philosophy, Nietzsche] Often rendered "overman" or "overhuman." Not a biological type, not a superior individual and not a state one attains, but an orientation of the self toward creating values and overcoming what one currently is. The Last Man's counterpart in the fork the guarantee's loss opens (Chapter 3). (3)
 
+Visionary rumor
+:   [Psychology, Jung] A rumor taken up because it gives form to a situation of collective distress or danger, as distinct from an ordinary rumor that travels on curiosity. Jung's case was the flying saucers of the 1950s. The book reads the critique of the attention economy as one. ≈ *dread rumor* and *wish rumor* (rumor research). (7)
+
 Wu wei
 :   [Philosophy, Daoist] Usually rendered "non-action." Better rendered "action that does not force": action along the grain of a situation, taken on the arrangement rather than the contents. ≈ *effortless action* (Daoist scholarship); *flow* (psychology, loosely, though flow is a state and wu wei is a way of acting). (9)
 
@@ -1579,6 +1599,8 @@ Douglas, K. M., Sutton, R. M., Callan, M. J., Dawtry, R. J., & Harvey, A. J. (20
 Douglas, K. M., Sutton, R. M., & Cichocka, A. (2017). The psychology of conspiracy theories. *Current Directions in Psychological Science, 26*(6), 538–542. <https://doi.org/10.1177/0963721417718261>
 
 Epstein, E. G., & Hamric, A. B. (2009). Moral distress, moral residue, and the crescendo effect. *The Journal of Clinical Ethics, 20*(4), 330–342. <https://doi.org/10.1086/jce200920406>
+
+Espírito Santo, D. (2023). Playful aliens: Deceit and antipodal narratives in Chilean ufology. *Anthropology and Humanism, 48*(2), 254–265. <https://doi.org/10.1111/anhu.12499>
 
 Faverio, M., & Sidoti, O. (2024, December 12). *Teens, social media and technology 2024*. Pew Research Center. <https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/>
 
@@ -1618,11 +1640,17 @@ Jaynes, J. (1976). *The origin of consciousness in the breakdown of the bicamera
 
 Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. *Science, 310*(5745), 116–119. <https://doi.org/10.1126/science.1111709>
 
-Jung, C. G. (1959). *Aion: Researches into the phenomenology of the self* (R. F. C. Hull, Trans.; Collected Works Vol. 9, Pt. 2). Princeton University Press. (Original work published 1951)
+Jones, R. A. (2003). Jung's view on myth and post-modern psychology. *Journal of Analytical Psychology, 48*(5), 619–628. <https://doi.org/10.1111/1465-5922.00423>
+
+Jung, C. G. (1959a). *Aion: Researches into the phenomenology of the self* (R. F. C. Hull, Trans.; Collected Works Vol. 9, Pt. 2). Princeton University Press. (Original work published 1951)
+
+Jung, C. G. (1959b). A visionary rumour. *Journal of Analytical Psychology, 4*(1), 5–19. <https://doi.org/10.1111/j.1465-5922.1959.00005.x>
 
 Jung, C. G. (1968a). On the psychology of the trickster-figure. In *The archetypes and the collective unconscious* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 9, Pt. 1, pp. 255–272). Princeton University Press. (Original work published 1954)
 
 Jung, C. G. (1968b). *Psychology and alchemy* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 12). Princeton University Press. (Original work published 1944)
+
+Jung, C. G. (1968c). The psychology of the child archetype. In *The archetypes and the collective unconscious* (R. F. C. Hull, Trans.; 2nd ed., Collected Works Vol. 9, Pt. 1). Princeton University Press. (Original work published 1940)
 
 Jung, C. G. (1971). *Psychological types* (H. G. Baynes, Trans., rev. R. F. C. Hull; Collected Works Vol. 6). Princeton University Press. (Original work published 1921)
 
@@ -1646,7 +1674,11 @@ Maier, S. F., & Seligman, M. E. P. (2016). Learned helplessness at fifty: Insigh
 
 Maravita, A., & Iriki, A. (2004). Tools for the body (schema). *Trends in Cognitive Sciences, 8*(2), 79–86. <https://doi.org/10.1016/j.tics.2003.12.008>
 
+Merchant, J. (2021). Archetypes and the 'impoverished environment' argument: A response to Goodwyn (2020). *Journal of Analytical Psychology, 66*(1), 132–152. <https://doi.org/10.1111/1468-5922.12654>
+
 Merleau-Ponty, M. (2012). *Phenomenology of perception* (D. A. Landes, Trans.). Routledge. (Original work published 1945)
+
+Myers, S. (2009). The cryptomnesic origins of Jung's dream of the multi-storeyed house. *Journal of Analytical Psychology, 54*(4), 513–531. <https://doi.org/10.1111/j.1468-5922.2009.01800.x>
 
 Nietzsche, F. (1909). *Thus spake Zarathustra: A book for all and none* (T. Common, Trans.; O. Levy, Ed.). T. N. Foulis. <https://www.gutenberg.org/ebooks/1998> (Original work published 1883–1885)
 
@@ -1672,6 +1704,14 @@ Slovic, P. (2007). "If I look at the mass I will never act": Psychic numbing and
 
 Stavrova, O., & Ehlebracht, D. (2019). The cynical genius illusion: Exploring and debunking lay beliefs about cynicism and competence. *Personality and Social Psychology Bulletin, 45*(2), 254–269. <https://doi.org/10.1177/0146167218783195>
 
+Stojanov, A., Bering, J. M., & Halberstadt, J. (2020). Does perceived lack of control lead to conspiracy theory beliefs? Findings from an online MTurk sample. *PLOS ONE, 15*(8), e0237771. <https://doi.org/10.1371/journal.pone.0237771>
+
+Stojanov, A., & Halberstadt, J. (2020). Does lack of control lead to conspiracy beliefs? A meta-analysis. *European Journal of Social Psychology, 50*(5), 955–968. <https://doi.org/10.1002/ejsp.2690>
+
+Stubbersfield, J. M., Tehrani, J. J., & Flynn, E. G. (2015). Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends. *British Journal of Psychology, 106*(2), 288–307. <https://doi.org/10.1111/bjop.12073>
+
+Tai, Z., & Sun, T. (2011). The rumouring of SARS during the 2003 epidemic in China. *Sociology of Health & Illness, 33*(5), 677–693. <https://doi.org/10.1111/j.1467-9566.2011.01329.x>
+
 Tocqueville, A. de. (2006). *Democracy in America* (Vol. 2; H. Reeve, Trans.). Project Gutenberg. <https://www.gutenberg.org/ebooks/816> (Original work published 1840)
 
 Voelkel, J. G., Stagnaro, M. N., Chu, J. Y., Pink, S. L., Mernyk, J. S., Redekopp, C., Ghezae, I., Cashman, M., Adjodah, D., Allen, L. G., Allis, L. V., Baleria, G., Ballantyne, N., Van Bavel, J. J., Blunden, H., Braley, A., Bryan, C. J., Celniker, J. B., Cikara, M., . . . Willer, R. (2024). Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity. *Science, 386*(6719), Article eadh4764. <https://doi.org/10.1126/science.adh4764>
@@ -1694,7 +1734,7 @@ Wegner, D. M. (2002). *The illusion of conscious will*. MIT Press.
 
 Wesner, E., Pavuluri, A., Norwood, E., Schmidt, B., & Bernat, E. (2023). Evaluating competing models of distress tolerance via structural equation modeling. *Journal of Psychiatric Research, 162*, 95–102. <https://doi.org/10.1016/j.jpsychires.2023.03.040>
 
-Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845>
+Whitson, J. A., & Galinsky, A. D. (2008). Lacking control increases illusory pattern perception. *Science, 322*(5898), 115–117. <https://doi.org/10.1126/science.1159845> (Correction published 2026, *Science, 394*[6829], eaeo7900)
 
 Wilson, T. D., Reinhard, D. A., Westgate, E. C., Gilbert, D. T., Ellerbeck, N., Hahn, C., Brown, C. L., & Shaked, A. (2014). Just think: The challenges of the disengaged mind. *Science, 345*(6192), 75–77. <https://doi.org/10.1126/science.1250830>
 
@@ -1783,9 +1823,11 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 | Teen use of social media rose while public concern was high | Supported | Faverio and Sidoti (2024): probability panel of 1,391 US teens, self-reported; 'almost constantly online' 24% a decade earlier vs nearly half in 2024. Says nothing about adults, or about the level of assent among teens | 7 |
 | Intentional binding as agency measure | Contested | Corroborative only | 5 |
 | Libet readiness potential as prior decision | Contested | Popular reading superseded; nothing rests on it | 5 |
-| Lacking control increases illusory pattern perception, including perceiving conspiracies | Supported | Whitson and Galinsky (2008): six experiments; supports the motive, not the book's specific claim about anonymous authority | 6 |
+| Lacking control increases illusory pattern perception, including perceiving conspiracies | Contested | Whitson and Galinsky (2008; erratum 2026); Stojanov and Halberstadt (2020) found no overall experimental effect on conspiracy belief; the correlation replicates (Stojanov et al., 2020) | 6 |
 | Conspiracy motives not satisfied by belief | Supported | Direction well supported; effect sizes uncertain | 6 |
-| Form-constancy across contents | Supported by observation | Copying not excluded; selection argument untested | 6 |
+| Form-constancy across contents | Supported by observation | Copying not excluded; selection within transmission is shown for some contents (next row), not yet for the agent-supplying form | 6 |
+| Retelling favors content bearing on recurring concerns (content bias) | Preliminary | Stubbersfield et al. (2015): social content recalled more faithfully along transmission chains; no effect on which stories people chose to read or pass on, in a small sample | 6 |
+| A visionary rumor answers a situation of collective danger | Speculative | Jung (1959b); one historical case, chosen because it fits; illustrative only, and Jung's archetypal explanation of it is not adopted | 7 |
 | Cynical genius illusion and calibration | Supported | Large multinational data | 9 |
 | Treatments reduce partisan animosity and antidemocratic attitudes | Supported | Voelkel et al. (2024), a 32,059-person experiment; attitudes, not long-run conduct; persistence not assessed here | 9 |
 | Affective polarization as the form civil conflict takes | Supported | Iyengar et al. (2019), review; the identification with the book's "civil conflict" is interpretive | 9 |
@@ -1797,7 +1839,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 ## Standing limits
 
-**The book has the form of what it diagnoses.** It describes a hidden order behind the visible one, an adversary, a disclosure and a reader who comes to see. Chapter 6 says this form does not sort by respectability, and the book falls under that judgment. Falsifiers and grades are a partial governor, not an exemption.
+**The book has the form of what it diagnoses.** It describes a hidden order behind the visible one, an adversary, a disclosure and a reader who comes to see. Chapter 6 says this form does not sort by respectability, and the book falls under that judgment. Falsifiers and grades are a partial governor, not an exemption. Chapter 7's reading of myth applies here too: a book is a story that gives a strain a shape, and only its author's conduct shows whether it is held or merely repeated.
 
 **The empirical support is selected.** The grades follow the stated scale, but the citations have not been audited symmetrically for disconfirming work. A hostile reader would find gaps.
 
@@ -1821,7 +1863,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 **Proposition 5.** *Domain test:* if conspiracy claims cluster around clearly attributable domains as readily as around diffuse ones, the mechanism is wrong. *Attribution experiment (the most valuable study the book implies):* compare correction alone, genuine attributional disclosure naming a real accountable agent, and a control. If disclosure does not outperform correction on endorsement, prefer the motivated-cognition account.
 
-**Proposition 6.** Longitudinal evidence that involvement in conspiracy belief limits itself with exposure would refute it. Evidence that form-constancy is fully explained by copying, with the shape absent wherever transmission is implausible, would remove the diagnostic force of the form argument.
+**Proposition 6.** Longitudinal evidence that involvement in conspiracy belief limits itself with exposure would refute it. Evidence that form-constancy is fully explained by copying, with the shape absent wherever transmission is implausible, would remove the diagnostic force of the form argument. *Selection test:* pass along transmission chains stories that share their content but differ in whether they supply an agent, with readers high and low in felt control. If the agent-supplying versions are not retold more faithfully, or chosen more often, by readers low in control, the claim that function explains uptake loses its support.
 
 **Proposition 7.** If the unfilled interval proved to be experienced as neutral rather than as relief from something, Proposition 7 would lose its content.
 
@@ -1833,7 +1875,7 @@ Grades: **Established**: replicated, adequately powered and consistent. **Suppor
 
 **Propositions 14–17.** *Understanding test (most important):* if mechanistic knowledge of recommendation systems predicts reduced use, controlling for confounds, the education remedy is better than the book allows. *Introspection test:* reliable introspective report of the moment of reach refutes Proposition 14. *Reliability test:* if more reliable systems carry greater public attributional knowledge, Proposition 15 is backwards. *Authorship test:* if authorship reports discriminate reliably between shaped and unshaped choices, Proposition 16 fails. *Vocabulary test:* if adopting critical vocabulary alone increases attributional knowledge, Proposition 17 fails.
 
-**Proposition 18.** *Conduct test at scale:* if people who assent to the critique behave differently from matched people who have never met it, the chapter is refuted. *Longitudinal test:* assent acting as a leading indicator of behavioral change would make it a stage rather than an equilibrium. *Specification test:* if most assenters can state the mechanism accurately, the conformity reading fails.
+**Proposition 18.** *Conduct test at scale:* if people who assent to the critique behave differently from matched people who have never met it, the chapter is refuted. *Longitudinal test:* assent acting as a leading indicator of behavioral change would make it a stage rather than an equilibrium. *Specification test:* if most assenters can state the mechanism accurately, the conformity reading fails. *Strain test:* if assent to the critique tracks knowledge of how recommendation systems work more closely than it tracks felt powerlessness, the reading of the critique as myth fails.
 
 **Proposition 19.** *Unpacking survey:* ask people who use "the algorithm" to unpack it into a decision. The proposition predicts near-universal failure, including among professional critics.
 
@@ -1851,6 +1893,8 @@ In the master text of this book, a dagger (†) marks a quotation or figure that
 2. **Jung, *Collected Works* 9i, ¶472** (Chapter 8). The passage on the trickster as "a forerunner of the saviour" is quoted from secondary sources and has not been checked against the printed volume. *Needed:* verification against CW 9i.
 3. **"Skin-encapsulated ego"** (Introduction and Conclusion). The phrase is widely attributed to Watts and associated with *The Book*. *Needed:* page location.
 4. **The 1998 NASA survey goal and its completion** (Chapter 1). The goal of finding 90 percent of the kilometer-class near-Earth objects is reported as set in 1998 and met. The text says "set for NASA" because the source of the mandate (Congress or NASA's own commitment) and the date of completion have not been confirmed. *Needed:* a NASA or Congressional primary document.
+5. **Jung, *Collected Works* 9i, ¶262** (Chapter 6). The phrases "tradition and transmission by migration" and "autochthonous revival" are quoted as they appear in Merchant (2021), who quotes the passage at length, and have not been checked against the printed volume. *Needed:* verification against CW 9i, and the page range of "The psychology of the child archetype" for the Works Cited.
+6. **Jung (1959b), "a situation of collective distress or danger"** (Chapter 7). The phrase was checked only against the APA PsycInfo abstract of the article, which quotes it. The fuller version in *Flying Saucers* (Collected Works Vol. 10) has not been consulted. *Needed:* the printed page of the 1959 article, or the paragraph in CW 10.
 
 ## Paraphrases awaiting verbatim wording (‡)
 

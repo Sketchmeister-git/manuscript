@@ -110,6 +110,9 @@ Moral distress
 Moral residue and the crescendo effect
 :   [Nursing ethics, Epstein and Hamric] The lasting weight of unresolved episodes of moral distress, which raises the baseline for the next episode and can end in withdrawal or numbing. (1)
 
+Mythopoiesis
+:   [Psychology, after Jung] The making of myth-shaped stories that give a shared strain a form. The book keeps the term for the form only, and not Jung's claim that the forms are inherited (archetypes). ≈ *myth-making*; *narrative sense-making* (social psychology); *content bias* (cultural evolution, for why some forms are retold). (4, 6, 7)
+
 Norm
 :   [Sociology; political science] A standard of conduct enforced by ambient expectation and mild social cost rather than by an authority. It is anonymous in origin but revisable by everyone it binds. ≈ *descriptive and injunctive norms* (social psychology); *custom*; *etiquette*. (9, Conclusion)
 
@@ -142,6 +145,9 @@ Subtraction without provision
 
 Übermensch
 :   [Philosophy, Nietzsche] Often rendered "overman" or "overhuman." Not a biological type, not a superior individual and not a state one attains, but an orientation of the self toward creating values and overcoming what one currently is. The Last Man's counterpart in the fork the guarantee's loss opens (Chapter 3). (3)
+
+Visionary rumor
+:   [Psychology, Jung] A rumor taken up because it gives form to a situation of collective distress or danger, as distinct from an ordinary rumor that travels on curiosity. Jung's case was the flying saucers of the 1950s. The book reads the critique of the attention economy as one. ≈ *dread rumor* and *wish rumor* (rumor research). (7)
 
 Wu wei
 :   [Philosophy, Daoist] Usually rendered "non-action." Better rendered "action that does not force": action along the grain of a situation, taken on the arrangement rather than the contents. ≈ *effortless action* (Daoist scholarship); *flow* (psychology, loosely, though flow is a state and wu wei is a way of acting). (9)
