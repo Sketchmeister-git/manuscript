@@ -1,5 +1,13 @@
 # Changelog: *The Lion's Problem*
 
+## Chapter 6: the premise stated as correlational (2026-12-25, draft for the author)
+
+| # | Location | Before | After |
+|---|---|---|---|
+| 1 | Ch. 6, near relatives | "The proposal here shares their premise that a loss of control invites an invented agent or pattern." | "The proposal here shares the premise of that early work, that a loss of control invites an invented agent or pattern, though for conspiracy belief the premise rests on correlation, not on experiment." |
+
+"Their" had come to point at Stojanov et al. after the 24 December insertion, so the sentence now names the early work.
+
 ## Lack of control and conspiracy belief: claim narrowed (2026-12-24)
 
 Author's instruction: apply the fix. Nothing about the argument's structure changes.
